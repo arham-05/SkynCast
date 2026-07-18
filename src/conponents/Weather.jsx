@@ -71,7 +71,7 @@ function Weather() {
       <div className="w-full max-w-md rounded-3xl bg-gradient-to-b from-blue-400 to-purple-300 p-6 shadow-2xl">
         {/* Heading */}
         <h1 className="text-center text-3xl sm:text-4xl font-bold text-white">
-          Check Our City Weather
+        Live Weather Forecast
         </h1>
 
         {/* Search */}
